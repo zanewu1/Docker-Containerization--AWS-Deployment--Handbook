@@ -1,4 +1,4 @@
-# FastAPI and Docker Integration of the Kaggle Playground Series S5E9 Project
+# FastAPI Integration - Docker Containerization - AWS EC2 Deployment of the Kaggle Playground Series S5E9 Project
 
 A FastAPI-based REST API for predicting BeatsPerMinute(BPM) for the Kaggle Playground Series S5E9 competition.
 
