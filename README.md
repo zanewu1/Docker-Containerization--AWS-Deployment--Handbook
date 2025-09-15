@@ -2,8 +2,9 @@
 
 A FastAPI-based REST API for predicting BeatsPerMinute(BPM) for the Kaggle Playground Series S5E9 competition.
 
-Docker image building and pushing to DockerHub instructions in "Docker Build/Run/Push to DockerHub Handbook.pdf"
-Running on AWS EC2 instance instructions in "AWS EC2 Docker Pull Handbook.pdf"
+Docker image building and pushing to DockerHub instructions in "Docker Build/Run/Push to DockerHub Handbook.pdf".
+
+Running on AWS EC2 instance instructions in "AWS EC2 Docker Pull Handbook.pdf".
 
 ## Features
 
