@@ -1,0 +1,7 @@
+joblib==1.5.2
+lightgbm==4.0.0
+polars==1.33.1
+pandas==2.1.4
+scikit-learn==1.7.2
+fastapi==0.78.0
+uvicorn[standard]==0.23.2
