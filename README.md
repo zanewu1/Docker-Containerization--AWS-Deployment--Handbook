@@ -186,7 +186,7 @@ import logging
 logging.basicConfig(level=logging.DEBUG)
 ```
 
-## 📄 License
+## License
 
 **Developer**: Zane Zhe An Wu
 **Project**: Kaggle Playground Series S5E9 - BPM Prediction
